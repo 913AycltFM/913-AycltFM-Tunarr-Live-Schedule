@@ -1,9 +1,9 @@
 {
   "timezone": "America/Chicago",
   "source": "AzuraCast",
-  "generated_at": "2027-01-01T11:02:58.217423-06:00",
-  "window_start": "2027-01-01T11:00:00-06:00",
-  "window_end": "2027-01-08T11:00:00-06:00",
+  "generated_at": "2027-01-01T15:17:56.020331-06:00",
+  "window_start": "2027-01-01T15:15:00-06:00",
+  "window_end": "2027-01-08T15:15:00-06:00",
   "stations": [
     {
       "id": "main",
@@ -11,41 +11,17 @@
       "azuracast_station_slug": "91.3_ayclt_fm",
       "hls_url": "https://tv.913aycltfm.com/memfs/d3db6896-53bb-4e0e-b3a6-0d5922d9c2ee.m3u8",
       "current": {
-        "start": "2027-01-01T11:00:00-06:00",
-        "end": "2027-01-01T12:00:00-06:00",
-        "title": "DJ WolfDen",
-        "dj": "DJ WolfDen",
-        "live_dj": true,
-        "description": "Streamer: DJ WolfDen"
+        "start": "2027-01-01T15:15:00-06:00",
+        "end": "2027-01-01T16:00:00-06:00",
+        "title": "Main",
+        "dj": null,
+        "live_dj": false,
+        "description": "No scheduled programme.",
+        "fallback": true
       },
       "schedule": [
         {
-          "start": "2027-01-01T11:00:00-06:00",
-          "end": "2027-01-01T12:00:00-06:00",
-          "title": "DJ WolfDen",
-          "dj": "DJ WolfDen",
-          "live_dj": true,
-          "description": "Streamer: DJ WolfDen"
-        },
-        {
-          "start": "2027-01-01T12:00:00-06:00",
-          "end": "2027-01-01T13:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T13:00:00-06:00",
-          "end": "2027-01-01T15:00:00-06:00",
-          "title": "Rock Doc",
-          "dj": "Rock Doc",
-          "live_dj": true,
-          "description": "Streamer: Rock Doc"
-        },
-        {
-          "start": "2027-01-01T15:00:00-06:00",
+          "start": "2027-01-01T15:15:00-06:00",
           "end": "2027-01-01T16:00:00-06:00",
           "title": "Main",
           "dj": null,
@@ -1270,11 +1246,37 @@
         },
         {
           "start": "2027-01-08T10:00:00-06:00",
-          "end": "2027-01-08T11:00:00-06:00",
+          "end": "2027-01-08T12:00:00-06:00",
           "title": "DJ WolfDen",
           "dj": "DJ WolfDen",
           "live_dj": true,
           "description": "Streamer: DJ WolfDen"
+        },
+        {
+          "start": "2027-01-08T12:00:00-06:00",
+          "end": "2027-01-08T13:00:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T13:00:00-06:00",
+          "end": "2027-01-08T15:00:00-06:00",
+          "title": "Rock Doc",
+          "dj": "Rock Doc",
+          "live_dj": true,
+          "description": "Streamer: Rock Doc"
+        },
+        {
+          "start": "2027-01-08T15:00:00-06:00",
+          "end": "2027-01-08T15:15:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
         }
       ]
     },
@@ -1284,8 +1286,8 @@
       "azuracast_station_slug": "91.3_ayclt_fm_hd2",
       "hls_url": "https://tv.913aycltfm.com/memfs/4a0f78a8-605e-4d77-bef3-856a0be6b864.m3u8",
       "current": {
-        "start": "2027-01-01T11:00:00-06:00",
-        "end": "2027-01-01T12:00:00-06:00",
+        "start": "2027-01-01T15:15:00-06:00",
+        "end": "2027-01-01T16:00:00-06:00",
         "title": "HD2",
         "dj": null,
         "live_dj": false,
@@ -1294,43 +1296,7 @@
       },
       "schedule": [
         {
-          "start": "2027-01-01T11:00:00-06:00",
-          "end": "2027-01-01T12:00:00-06:00",
-          "title": "HD2",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T12:00:00-06:00",
-          "end": "2027-01-01T13:00:00-06:00",
-          "title": "HD2",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T13:00:00-06:00",
-          "end": "2027-01-01T14:00:00-06:00",
-          "title": "HD2",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T14:00:00-06:00",
-          "end": "2027-01-01T15:00:00-06:00",
-          "title": "HD2",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T15:00:00-06:00",
+          "start": "2027-01-01T15:15:00-06:00",
           "end": "2027-01-01T16:00:00-06:00",
           "title": "HD2",
           "dj": null,
@@ -2792,6 +2758,51 @@
         {
           "start": "2027-01-08T10:00:00-06:00",
           "end": "2027-01-08T11:00:00-06:00",
+          "title": "HD2",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T11:00:00-06:00",
+          "end": "2027-01-08T12:00:00-06:00",
+          "title": "HD2",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T12:00:00-06:00",
+          "end": "2027-01-08T13:00:00-06:00",
+          "title": "HD2",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T13:00:00-06:00",
+          "end": "2027-01-08T14:00:00-06:00",
+          "title": "HD2",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T14:00:00-06:00",
+          "end": "2027-01-08T15:00:00-06:00",
+          "title": "HD2",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T15:00:00-06:00",
+          "end": "2027-01-08T15:15:00-06:00",
           "title": "HD2",
           "dj": null,
           "live_dj": false,
@@ -2806,8 +2817,8 @@
       "azuracast_station_slug": "91.3_ayclt_fm_hd3",
       "hls_url": "https://tv.913aycltfm.com/memfs/82b79fbe-496d-4dd8-b4a2-47ecc8580448.m3u8",
       "current": {
-        "start": "2027-01-01T11:00:00-06:00",
-        "end": "2027-01-01T12:00:00-06:00",
+        "start": "2027-01-01T15:15:00-06:00",
+        "end": "2027-01-01T16:00:00-06:00",
         "title": "HD3",
         "dj": null,
         "live_dj": false,
@@ -2816,43 +2827,7 @@
       },
       "schedule": [
         {
-          "start": "2027-01-01T11:00:00-06:00",
-          "end": "2027-01-01T12:00:00-06:00",
-          "title": "HD3",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T12:00:00-06:00",
-          "end": "2027-01-01T13:00:00-06:00",
-          "title": "HD3",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T13:00:00-06:00",
-          "end": "2027-01-01T14:00:00-06:00",
-          "title": "HD3",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T14:00:00-06:00",
-          "end": "2027-01-01T15:00:00-06:00",
-          "title": "HD3",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T15:00:00-06:00",
+          "start": "2027-01-01T15:15:00-06:00",
           "end": "2027-01-01T16:00:00-06:00",
           "title": "HD3",
           "dj": null,
@@ -4321,6 +4296,51 @@
         {
           "start": "2027-01-08T10:00:00-06:00",
           "end": "2027-01-08T11:00:00-06:00",
+          "title": "HD3",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T11:00:00-06:00",
+          "end": "2027-01-08T12:00:00-06:00",
+          "title": "HD3",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T12:00:00-06:00",
+          "end": "2027-01-08T13:00:00-06:00",
+          "title": "HD3",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T13:00:00-06:00",
+          "end": "2027-01-08T14:00:00-06:00",
+          "title": "HD3",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T14:00:00-06:00",
+          "end": "2027-01-08T15:00:00-06:00",
+          "title": "HD3",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T15:00:00-06:00",
+          "end": "2027-01-08T15:15:00-06:00",
           "title": "HD3",
           "dj": null,
           "live_dj": false,
@@ -4335,8 +4355,8 @@
       "azuracast_station_slug": "91.3_ayclt_fm_hd4",
       "hls_url": "https://tv.913aycltfm.com/memfs/37bb8b8d-610f-4130-92af-f81ba448647c.m3u8",
       "current": {
-        "start": "2027-01-01T11:00:00-06:00",
-        "end": "2027-01-01T12:00:00-06:00",
+        "start": "2027-01-01T15:15:00-06:00",
+        "end": "2027-01-01T16:00:00-06:00",
         "title": "HD4",
         "dj": null,
         "live_dj": false,
@@ -4345,43 +4365,7 @@
       },
       "schedule": [
         {
-          "start": "2027-01-01T11:00:00-06:00",
-          "end": "2027-01-01T12:00:00-06:00",
-          "title": "HD4",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T12:00:00-06:00",
-          "end": "2027-01-01T13:00:00-06:00",
-          "title": "HD4",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T13:00:00-06:00",
-          "end": "2027-01-01T14:00:00-06:00",
-          "title": "HD4",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T14:00:00-06:00",
-          "end": "2027-01-01T15:00:00-06:00",
-          "title": "HD4",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T15:00:00-06:00",
+          "start": "2027-01-01T15:15:00-06:00",
           "end": "2027-01-01T16:00:00-06:00",
           "title": "HD4",
           "dj": null,
@@ -5850,6 +5834,51 @@
         {
           "start": "2027-01-08T10:00:00-06:00",
           "end": "2027-01-08T11:00:00-06:00",
+          "title": "HD4",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T11:00:00-06:00",
+          "end": "2027-01-08T12:00:00-06:00",
+          "title": "HD4",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T12:00:00-06:00",
+          "end": "2027-01-08T13:00:00-06:00",
+          "title": "HD4",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T13:00:00-06:00",
+          "end": "2027-01-08T14:00:00-06:00",
+          "title": "HD4",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T14:00:00-06:00",
+          "end": "2027-01-08T15:00:00-06:00",
+          "title": "HD4",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T15:00:00-06:00",
+          "end": "2027-01-08T15:15:00-06:00",
           "title": "HD4",
           "dj": null,
           "live_dj": false,
@@ -5864,8 +5893,8 @@
       "azuracast_station_slug": "gaming_central_radio",
       "hls_url": "https://tv.913aycltfm.com/memfs/c52798cf-34a3-4f1c-9212-0a0b9d9b39ed.m3u8",
       "current": {
-        "start": "2027-01-01T11:00:00-06:00",
-        "end": "2027-01-01T12:00:00-06:00",
+        "start": "2027-01-01T15:15:00-06:00",
+        "end": "2027-01-01T16:00:00-06:00",
         "title": "Gaming Central Radio",
         "dj": null,
         "live_dj": false,
@@ -5874,43 +5903,7 @@
       },
       "schedule": [
         {
-          "start": "2027-01-01T11:00:00-06:00",
-          "end": "2027-01-01T12:00:00-06:00",
-          "title": "Gaming Central Radio",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T12:00:00-06:00",
-          "end": "2027-01-01T13:00:00-06:00",
-          "title": "Gaming Central Radio",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T13:00:00-06:00",
-          "end": "2027-01-01T14:00:00-06:00",
-          "title": "Gaming Central Radio",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T14:00:00-06:00",
-          "end": "2027-01-01T15:00:00-06:00",
-          "title": "Gaming Central Radio",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T15:00:00-06:00",
+          "start": "2027-01-01T15:15:00-06:00",
           "end": "2027-01-01T16:00:00-06:00",
           "title": "Gaming Central Radio",
           "dj": null,
@@ -7379,6 +7372,51 @@
         {
           "start": "2027-01-08T10:00:00-06:00",
           "end": "2027-01-08T11:00:00-06:00",
+          "title": "Gaming Central Radio",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T11:00:00-06:00",
+          "end": "2027-01-08T12:00:00-06:00",
+          "title": "Gaming Central Radio",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T12:00:00-06:00",
+          "end": "2027-01-08T13:00:00-06:00",
+          "title": "Gaming Central Radio",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T13:00:00-06:00",
+          "end": "2027-01-08T14:00:00-06:00",
+          "title": "Gaming Central Radio",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T14:00:00-06:00",
+          "end": "2027-01-08T15:00:00-06:00",
+          "title": "Gaming Central Radio",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T15:00:00-06:00",
+          "end": "2027-01-08T15:15:00-06:00",
           "title": "Gaming Central Radio",
           "dj": null,
           "live_dj": false,
@@ -7394,41 +7432,17 @@
       "name": "Live Studio Cam",
       "hls_url": "https://tv.913aycltfm.com/memfs/810e35d3-d0c9-4d33-9b18-5878d0277a23.m3u8",
       "current": {
-        "start": "2027-01-01T11:00:00-06:00",
-        "end": "2027-01-01T12:00:00-06:00",
-        "title": "DJ WolfDen",
-        "dj": "DJ WolfDen",
-        "live_dj": true,
-        "description": "Streamer: DJ WolfDen"
+        "start": "2027-01-01T15:15:00-06:00",
+        "end": "2027-01-01T16:00:00-06:00",
+        "title": "Main",
+        "dj": null,
+        "live_dj": false,
+        "description": "No scheduled programme.",
+        "fallback": true
       },
       "schedule": [
         {
-          "start": "2027-01-01T11:00:00-06:00",
-          "end": "2027-01-01T12:00:00-06:00",
-          "title": "DJ WolfDen",
-          "dj": "DJ WolfDen",
-          "live_dj": true,
-          "description": "Streamer: DJ WolfDen"
-        },
-        {
-          "start": "2027-01-01T12:00:00-06:00",
-          "end": "2027-01-01T13:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T13:00:00-06:00",
-          "end": "2027-01-01T15:00:00-06:00",
-          "title": "Rock Doc",
-          "dj": "Rock Doc",
-          "live_dj": true,
-          "description": "Streamer: Rock Doc"
-        },
-        {
-          "start": "2027-01-01T15:00:00-06:00",
+          "start": "2027-01-01T15:15:00-06:00",
           "end": "2027-01-01T16:00:00-06:00",
           "title": "Main",
           "dj": null,
@@ -8653,11 +8667,37 @@
         },
         {
           "start": "2027-01-08T10:00:00-06:00",
-          "end": "2027-01-08T11:00:00-06:00",
+          "end": "2027-01-08T12:00:00-06:00",
           "title": "DJ WolfDen",
           "dj": "DJ WolfDen",
           "live_dj": true,
           "description": "Streamer: DJ WolfDen"
+        },
+        {
+          "start": "2027-01-08T12:00:00-06:00",
+          "end": "2027-01-08T13:00:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T13:00:00-06:00",
+          "end": "2027-01-08T15:00:00-06:00",
+          "title": "Rock Doc",
+          "dj": "Rock Doc",
+          "live_dj": true,
+          "description": "Streamer: Rock Doc"
+        },
+        {
+          "start": "2027-01-08T15:00:00-06:00",
+          "end": "2027-01-08T15:15:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
         }
       ]
     },
@@ -8666,41 +8706,17 @@
       "name": "Mobile Studio Cam",
       "hls_url": "https://tv.913aycltfm.com/memfs/8ec7bda8-0ae8-4d41-83f9-68e140c17757.m3u8",
       "current": {
-        "start": "2027-01-01T11:00:00-06:00",
-        "end": "2027-01-01T12:00:00-06:00",
-        "title": "DJ WolfDen",
-        "dj": "DJ WolfDen",
-        "live_dj": true,
-        "description": "Streamer: DJ WolfDen"
+        "start": "2027-01-01T15:15:00-06:00",
+        "end": "2027-01-01T16:00:00-06:00",
+        "title": "Main",
+        "dj": null,
+        "live_dj": false,
+        "description": "No scheduled programme.",
+        "fallback": true
       },
       "schedule": [
         {
-          "start": "2027-01-01T11:00:00-06:00",
-          "end": "2027-01-01T12:00:00-06:00",
-          "title": "DJ WolfDen",
-          "dj": "DJ WolfDen",
-          "live_dj": true,
-          "description": "Streamer: DJ WolfDen"
-        },
-        {
-          "start": "2027-01-01T12:00:00-06:00",
-          "end": "2027-01-01T13:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T13:00:00-06:00",
-          "end": "2027-01-01T15:00:00-06:00",
-          "title": "Rock Doc",
-          "dj": "Rock Doc",
-          "live_dj": true,
-          "description": "Streamer: Rock Doc"
-        },
-        {
-          "start": "2027-01-01T15:00:00-06:00",
+          "start": "2027-01-01T15:15:00-06:00",
           "end": "2027-01-01T16:00:00-06:00",
           "title": "Main",
           "dj": null,
@@ -9925,11 +9941,37 @@
         },
         {
           "start": "2027-01-08T10:00:00-06:00",
-          "end": "2027-01-08T11:00:00-06:00",
+          "end": "2027-01-08T12:00:00-06:00",
           "title": "DJ WolfDen",
           "dj": "DJ WolfDen",
           "live_dj": true,
           "description": "Streamer: DJ WolfDen"
+        },
+        {
+          "start": "2027-01-08T12:00:00-06:00",
+          "end": "2027-01-08T13:00:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T13:00:00-06:00",
+          "end": "2027-01-08T15:00:00-06:00",
+          "title": "Rock Doc",
+          "dj": "Rock Doc",
+          "live_dj": true,
+          "description": "Streamer: Rock Doc"
+        },
+        {
+          "start": "2027-01-08T15:00:00-06:00",
+          "end": "2027-01-08T15:15:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
         }
       ]
     }
