@@ -177,7 +177,6 @@ def main():
     end_day = start_day + timedelta(days=7)
     api_key = os.getenv("AZURACAST_API_KEY", "").strip()
     output = {
-        "generated_at": now.isoformat(),
         "timezone": config.get("timezone", "America/Chicago"),
         "source": "AzuraCast",
         "stations": [],
