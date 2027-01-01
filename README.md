@@ -1,50 +1,39 @@
 # 91.3 Ayclt FM Tunarr Live Schedule
 
-A separate integration project for connecting 91.3 Ayclt FM's AzuraCast DJ schedules with live video/audio streams hosted by Datarhei Restreamer and a Tunarr-compatible TV workflow.
+A separate integration project for connecting 91.3 Ayclt FM's AzuraCast DJ schedules with the configured HLS streams and a Tunarr-compatible TV workflow.
 
-## Goals
+## Stations and streams
 
-- Read current and upcoming DJ schedules from the 91.3 Ayclt FM AzuraCast station schedule APIs.
-- Map each station to its corresponding live Restreamer HLS stream.
-- Publish machine-readable schedule and stream-mapping data for the Tunarr integration.
-- Keep this integration separate from the existing [91.3 Ayclt FM TV](https://github.com/913AycltFM/91.3-Ayclt-FM-TV) project.
+The complete seven-stream mapping is in [config/streams.json](config/streams.json). It includes Main, HD2, HD3, HD4, Gaming Central Radio, Live Studio Cam, and Mobile Studio Cam. The five radio stations are mapped to their AzuraCast station slugs; the two studio cameras are stream-only entries.
 
-## Stations
+## Automatic schedule synchronization
 
-| Station | AzuraCast station slug |
-|---|---|
-| Main | `91.3_ayclt_fm` |
-| HD2 | `91.3_ayclt_fm_hd2` |
-| HD3 | `91.3_ayclt_fm_hd3` |
-| HD4 | `91.3_ayclt_fm_hd4` |
-| Gaming Central Radio | `gaming_central_radio` |
+`sync_schedule.py` fetches the AzuraCast schedules for all five radio stations, normalizes timestamps to America/Chicago, and writes `live_schedule.json`. Each radio station entry includes its HLS URL, the full fetched schedule window, and the currently active programme when one is found. Camera streams are included separately because they do not have DJ schedules.
 
-Schedule API pattern:
+GitHub Actions runs the synchronizer every five minutes and can also be started manually from the Actions tab. Updated schedule data is committed to `main` only when the generated content changes.
+
+The schedule API pattern is:
 
 ```
 https://radio.913aycltfm.com/api/station/{station_slug}/schedule
 ```
 
-## Integration design
+## Run locally
 
-1. Fetch station schedules from AzuraCast.
-2. Normalize schedule entries and times to the station's local timezone (America/Chicago).
-3. Associate each station with its configured Restreamer HLS URL.
-4. Generate schedule and stream-mapping outputs for the selected Tunarr integration method.
+Requires Python 3.10 or newer:
 
-## Configuration
+```bash
+python sync_schedule.py
+```
 
-Restreamer HLS URLs and Tunarr connection details must be supplied by the operator. They are intentionally not guessed or copied from the existing TV project's Tunarr-generated `/memfs/` stream URLs.
+Optional environment variables:
 
-Do not commit passwords, API keys, access tokens, or other secrets. Use GitHub Actions secrets or local environment variables for credentials.
+- `AZURACAST_BASE_URL`: defaults to `https://radio.913aycltfm.com`.
+- `AZURACAST_API_KEY`: optional AzuraCast API key. If needed in GitHub Actions, add it as a repository secret named `AZURACAST_API_KEY`.
 
-## Important notes
+## Security and boundaries
 
-- The existing TV repository remains the source of its current M3U and XMLTV outputs.
-- This repository is a separate integration and must not modify the existing TV repository's files.
-- Only confirmed Restreamer HLS endpoints should be used as live stream sources.
-- Tunarr's supported live-input workflow and version should be verified before enabling automated publishing.
-
-## Status
-
-Initial project scaffold. Next implementation step: add the schedule synchronizer and the operator-provided Restreamer stream map, then validate the chosen Tunarr integration path.
+- Never commit passwords, API keys, access tokens, or other secrets.
+- The HLS URLs in `config/streams.json` are the operator-provided stream mappings.
+- The existing [91.3 Ayclt FM TV](https://github.com/913AycltFM/91.3-Ayclt-FM-TV) repository remains separate and is not modified by this project.
+- This project currently generates schedule and stream mapping data. It does not yet write channels or schedules into Tunarr; that requires confirming the supported Tunarr API/import workflow and the installed Tunarr version.
