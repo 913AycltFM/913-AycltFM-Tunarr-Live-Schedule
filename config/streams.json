@@ -1,0 +1,52 @@
+{
+  "timezone": "America/Chicago",
+  "streams": [
+    {
+      "id": "main",
+      "name": "Main",
+      "type": "radio",
+      "azuracast_station_slug": "91.3_ayclt_fm",
+      "hls_url": "https://tv.913aycltfm.com/memfs/d3db6896-53bb-4e0e-b3a6-0d5922d9c2ee.m3u8"
+    },
+    {
+      "id": "hd2",
+      "name": "HD2",
+      "type": "radio",
+      "azuracast_station_slug": "91.3_ayclt_fm_hd2",
+      "hls_url": "https://tv.913aycltfm.com/memfs/4a0f78a8-605e-4d77-bef3-856a0be6b864.m3u8"
+    },
+    {
+      "id": "hd3",
+      "name": "HD3",
+      "type": "radio",
+      "azuracast_station_slug": "91.3_ayclt_fm_hd3",
+      "hls_url": "https://tv.913aycltfm.com/memfs/82b79fbe-496d-4dd8-b4a2-47ecc8580448.m3u8"
+    },
+    {
+      "id": "hd4",
+      "name": "HD4",
+      "type": "radio",
+      "azuracast_station_slug": "91.3_ayclt_fm_hd4",
+      "hls_url": "https://tv.913aycltfm.com/memfs/37bb8b8d-610f-4130-92af-f81ba448647c.m3u8"
+    },
+    {
+      "id": "gaming-central-radio",
+      "name": "Gaming Central Radio",
+      "type": "radio",
+      "azuracast_station_slug": "gaming_central_radio",
+      "hls_url": "https://tv.913aycltfm.com/memfs/c52798cf-34a3-4f1c-9212-0a0b9d9b39ed.m3u8"
+    },
+    {
+      "id": "live-studio-cam",
+      "name": "Live Studio Cam",
+      "type": "camera",
+      "hls_url": "https://tv.913aycltfm.com/memfs/810e35d3-d0c9-4d33-9b18-5878d0277a23.m3u8"
+    },
+    {
+      "id": "mobile-studio-cam",
+      "name": "Mobile Studio Cam",
+      "type": "camera",
+      "hls_url": "https://tv.913aycltfm.com/memfs/8ec7bda8-0ae8-4d41-83f9-68e140c17757.m3u8"
+    }
+  ]
+}
