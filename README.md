@@ -8,7 +8,7 @@ The complete seven-stream mapping is in [config/streams.json](config/streams.jso
 
 ## Automatic schedule synchronization
 
-`sync_schedule.py` fetches the AzuraCast schedules for all five radio stations, normalizes timestamps to America/Chicago, and writes `live_schedule.json`. Each radio station entry includes its HLS URL, the full fetched schedule window, and the currently active programme when one is found. Camera streams are included separately because they do not have DJ schedules.
+`sync_schedule.py` fetches the AzuraCast schedules for all five radio stations, normalizes timestamps to America/Chicago, and writes `live_schedule.json` for a rolling seven-day window. It removes duplicate and overlapping entries, fills unscheduled gaps with hourly station fallback blocks, and validates each timeline before publishing. Each radio station entry includes its HLS URL, current programme, and complete schedule. Both studio camera entries mirror the Main station's current programme and seven-day schedule while retaining their own HLS URLs.
 
 GitHub Actions runs the synchronizer every five minutes and can also be started manually from the Actions tab. Updated schedule data is committed to `main` only when the generated content changes.
 
