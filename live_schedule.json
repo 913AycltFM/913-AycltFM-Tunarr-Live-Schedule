@@ -1,9 +1,9 @@
 {
   "timezone": "America/Chicago",
   "source": "AzuraCast",
-  "generated_at": "2027-01-01T15:17:56.020331-06:00",
-  "window_start": "2027-01-01T15:15:00-06:00",
-  "window_end": "2027-01-08T15:15:00-06:00",
+  "generated_at": "2027-01-01T20:03:12.912932-06:00",
+  "window_start": "2027-01-01T20:00:00-06:00",
+  "window_end": "2027-01-08T20:00:00-06:00",
   "stations": [
     {
       "id": "main",
@@ -11,44 +11,16 @@
       "azuracast_station_slug": "91.3_ayclt_fm",
       "hls_url": "https://tv.913aycltfm.com/memfs/d3db6896-53bb-4e0e-b3a6-0d5922d9c2ee.m3u8",
       "current": {
-        "start": "2027-01-01T15:15:00-06:00",
-        "end": "2027-01-01T16:00:00-06:00",
-        "title": "Main",
-        "dj": null,
-        "live_dj": false,
-        "description": "No scheduled programme.",
-        "fallback": true
+        "start": "2027-01-01T20:00:00-06:00",
+        "end": "2027-01-01T22:00:00-06:00",
+        "title": "DJ Nicko",
+        "dj": "DJ Nicko",
+        "live_dj": true,
+        "description": "Streamer: DJ Nicko"
       },
       "schedule": [
         {
-          "start": "2027-01-01T15:15:00-06:00",
-          "end": "2027-01-01T16:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T16:00:00-06:00",
-          "end": "2027-01-01T17:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T17:00:00-06:00",
-          "end": "2027-01-01T18:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T18:00:00-06:00",
+          "start": "2027-01-01T20:00:00-06:00",
           "end": "2027-01-01T22:00:00-06:00",
           "title": "DJ Nicko",
           "dj": "DJ Nicko",
@@ -1271,12 +1243,38 @@
         },
         {
           "start": "2027-01-08T15:00:00-06:00",
-          "end": "2027-01-08T15:15:00-06:00",
+          "end": "2027-01-08T16:00:00-06:00",
           "title": "Main",
           "dj": null,
           "live_dj": false,
           "description": "No scheduled programme.",
           "fallback": true
+        },
+        {
+          "start": "2027-01-08T16:00:00-06:00",
+          "end": "2027-01-08T17:00:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T17:00:00-06:00",
+          "end": "2027-01-08T18:00:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T18:00:00-06:00",
+          "end": "2027-01-08T20:00:00-06:00",
+          "title": "DJ Nicko",
+          "dj": "DJ Nicko",
+          "live_dj": true,
+          "description": "Streamer: DJ Nicko"
         }
       ]
     },
@@ -1286,60 +1284,14 @@
       "azuracast_station_slug": "91.3_ayclt_fm_hd2",
       "hls_url": "https://tv.913aycltfm.com/memfs/4a0f78a8-605e-4d77-bef3-856a0be6b864.m3u8",
       "current": {
-        "start": "2027-01-01T15:15:00-06:00",
-        "end": "2027-01-01T16:00:00-06:00",
-        "title": "HD2",
+        "start": "2027-01-01T20:00:00-06:00",
+        "end": "2027-01-01T21:00:00-06:00",
+        "title": "Deep Cuts With Steve Habig",
         "dj": null,
         "live_dj": false,
-        "description": "No scheduled programme.",
-        "fallback": true
+        "description": "Playlist: Deep Cuts With Steve Habig"
       },
       "schedule": [
-        {
-          "start": "2027-01-01T15:15:00-06:00",
-          "end": "2027-01-01T16:00:00-06:00",
-          "title": "HD2",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T16:00:00-06:00",
-          "end": "2027-01-01T17:00:00-06:00",
-          "title": "HD2",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T17:00:00-06:00",
-          "end": "2027-01-01T18:00:00-06:00",
-          "title": "HD2",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T18:00:00-06:00",
-          "end": "2027-01-01T19:00:00-06:00",
-          "title": "HD2",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T19:00:00-06:00",
-          "end": "2027-01-01T20:00:00-06:00",
-          "title": "HD2",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
         {
           "start": "2027-01-01T20:00:00-06:00",
           "end": "2027-01-01T21:00:00-06:00",
@@ -2802,7 +2754,43 @@
         },
         {
           "start": "2027-01-08T15:00:00-06:00",
-          "end": "2027-01-08T15:15:00-06:00",
+          "end": "2027-01-08T16:00:00-06:00",
+          "title": "HD2",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T16:00:00-06:00",
+          "end": "2027-01-08T17:00:00-06:00",
+          "title": "HD2",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T17:00:00-06:00",
+          "end": "2027-01-08T18:00:00-06:00",
+          "title": "HD2",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T18:00:00-06:00",
+          "end": "2027-01-08T19:00:00-06:00",
+          "title": "HD2",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T19:00:00-06:00",
+          "end": "2027-01-08T20:00:00-06:00",
           "title": "HD2",
           "dj": null,
           "live_dj": false,
@@ -2817,8 +2805,8 @@
       "azuracast_station_slug": "91.3_ayclt_fm_hd3",
       "hls_url": "https://tv.913aycltfm.com/memfs/82b79fbe-496d-4dd8-b4a2-47ecc8580448.m3u8",
       "current": {
-        "start": "2027-01-01T15:15:00-06:00",
-        "end": "2027-01-01T16:00:00-06:00",
+        "start": "2027-01-01T20:00:00-06:00",
+        "end": "2027-01-01T21:00:00-06:00",
         "title": "HD3",
         "dj": null,
         "live_dj": false,
@@ -2826,51 +2814,6 @@
         "fallback": true
       },
       "schedule": [
-        {
-          "start": "2027-01-01T15:15:00-06:00",
-          "end": "2027-01-01T16:00:00-06:00",
-          "title": "HD3",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T16:00:00-06:00",
-          "end": "2027-01-01T17:00:00-06:00",
-          "title": "HD3",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T17:00:00-06:00",
-          "end": "2027-01-01T18:00:00-06:00",
-          "title": "HD3",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T18:00:00-06:00",
-          "end": "2027-01-01T19:00:00-06:00",
-          "title": "HD3",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T19:00:00-06:00",
-          "end": "2027-01-01T20:00:00-06:00",
-          "title": "HD3",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
         {
           "start": "2027-01-01T20:00:00-06:00",
           "end": "2027-01-01T21:00:00-06:00",
@@ -4340,7 +4283,43 @@
         },
         {
           "start": "2027-01-08T15:00:00-06:00",
-          "end": "2027-01-08T15:15:00-06:00",
+          "end": "2027-01-08T16:00:00-06:00",
+          "title": "HD3",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T16:00:00-06:00",
+          "end": "2027-01-08T17:00:00-06:00",
+          "title": "HD3",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T17:00:00-06:00",
+          "end": "2027-01-08T18:00:00-06:00",
+          "title": "HD3",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T18:00:00-06:00",
+          "end": "2027-01-08T19:00:00-06:00",
+          "title": "HD3",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T19:00:00-06:00",
+          "end": "2027-01-08T20:00:00-06:00",
           "title": "HD3",
           "dj": null,
           "live_dj": false,
@@ -4355,8 +4334,8 @@
       "azuracast_station_slug": "91.3_ayclt_fm_hd4",
       "hls_url": "https://tv.913aycltfm.com/memfs/37bb8b8d-610f-4130-92af-f81ba448647c.m3u8",
       "current": {
-        "start": "2027-01-01T15:15:00-06:00",
-        "end": "2027-01-01T16:00:00-06:00",
+        "start": "2027-01-01T20:00:00-06:00",
+        "end": "2027-01-01T21:00:00-06:00",
         "title": "HD4",
         "dj": null,
         "live_dj": false,
@@ -4364,51 +4343,6 @@
         "fallback": true
       },
       "schedule": [
-        {
-          "start": "2027-01-01T15:15:00-06:00",
-          "end": "2027-01-01T16:00:00-06:00",
-          "title": "HD4",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T16:00:00-06:00",
-          "end": "2027-01-01T17:00:00-06:00",
-          "title": "HD4",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T17:00:00-06:00",
-          "end": "2027-01-01T18:00:00-06:00",
-          "title": "HD4",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T18:00:00-06:00",
-          "end": "2027-01-01T19:00:00-06:00",
-          "title": "HD4",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T19:00:00-06:00",
-          "end": "2027-01-01T20:00:00-06:00",
-          "title": "HD4",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
         {
           "start": "2027-01-01T20:00:00-06:00",
           "end": "2027-01-01T21:00:00-06:00",
@@ -5878,7 +5812,43 @@
         },
         {
           "start": "2027-01-08T15:00:00-06:00",
-          "end": "2027-01-08T15:15:00-06:00",
+          "end": "2027-01-08T16:00:00-06:00",
+          "title": "HD4",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T16:00:00-06:00",
+          "end": "2027-01-08T17:00:00-06:00",
+          "title": "HD4",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T17:00:00-06:00",
+          "end": "2027-01-08T18:00:00-06:00",
+          "title": "HD4",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T18:00:00-06:00",
+          "end": "2027-01-08T19:00:00-06:00",
+          "title": "HD4",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T19:00:00-06:00",
+          "end": "2027-01-08T20:00:00-06:00",
           "title": "HD4",
           "dj": null,
           "live_dj": false,
@@ -5893,8 +5863,8 @@
       "azuracast_station_slug": "gaming_central_radio",
       "hls_url": "https://tv.913aycltfm.com/memfs/c52798cf-34a3-4f1c-9212-0a0b9d9b39ed.m3u8",
       "current": {
-        "start": "2027-01-01T15:15:00-06:00",
-        "end": "2027-01-01T16:00:00-06:00",
+        "start": "2027-01-01T20:00:00-06:00",
+        "end": "2027-01-01T21:00:00-06:00",
         "title": "Gaming Central Radio",
         "dj": null,
         "live_dj": false,
@@ -5902,51 +5872,6 @@
         "fallback": true
       },
       "schedule": [
-        {
-          "start": "2027-01-01T15:15:00-06:00",
-          "end": "2027-01-01T16:00:00-06:00",
-          "title": "Gaming Central Radio",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T16:00:00-06:00",
-          "end": "2027-01-01T17:00:00-06:00",
-          "title": "Gaming Central Radio",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T17:00:00-06:00",
-          "end": "2027-01-01T18:00:00-06:00",
-          "title": "Gaming Central Radio",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T18:00:00-06:00",
-          "end": "2027-01-01T19:00:00-06:00",
-          "title": "Gaming Central Radio",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T19:00:00-06:00",
-          "end": "2027-01-01T20:00:00-06:00",
-          "title": "Gaming Central Radio",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
         {
           "start": "2027-01-01T20:00:00-06:00",
           "end": "2027-01-01T21:00:00-06:00",
@@ -7416,7 +7341,43 @@
         },
         {
           "start": "2027-01-08T15:00:00-06:00",
-          "end": "2027-01-08T15:15:00-06:00",
+          "end": "2027-01-08T16:00:00-06:00",
+          "title": "Gaming Central Radio",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T16:00:00-06:00",
+          "end": "2027-01-08T17:00:00-06:00",
+          "title": "Gaming Central Radio",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T17:00:00-06:00",
+          "end": "2027-01-08T18:00:00-06:00",
+          "title": "Gaming Central Radio",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T18:00:00-06:00",
+          "end": "2027-01-08T19:00:00-06:00",
+          "title": "Gaming Central Radio",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T19:00:00-06:00",
+          "end": "2027-01-08T20:00:00-06:00",
           "title": "Gaming Central Radio",
           "dj": null,
           "live_dj": false,
@@ -7432,44 +7393,16 @@
       "name": "Live Studio Cam",
       "hls_url": "https://tv.913aycltfm.com/memfs/810e35d3-d0c9-4d33-9b18-5878d0277a23.m3u8",
       "current": {
-        "start": "2027-01-01T15:15:00-06:00",
-        "end": "2027-01-01T16:00:00-06:00",
-        "title": "Main",
-        "dj": null,
-        "live_dj": false,
-        "description": "No scheduled programme.",
-        "fallback": true
+        "start": "2027-01-01T20:00:00-06:00",
+        "end": "2027-01-01T22:00:00-06:00",
+        "title": "DJ Nicko",
+        "dj": "DJ Nicko",
+        "live_dj": true,
+        "description": "Streamer: DJ Nicko"
       },
       "schedule": [
         {
-          "start": "2027-01-01T15:15:00-06:00",
-          "end": "2027-01-01T16:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T16:00:00-06:00",
-          "end": "2027-01-01T17:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T17:00:00-06:00",
-          "end": "2027-01-01T18:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T18:00:00-06:00",
+          "start": "2027-01-01T20:00:00-06:00",
           "end": "2027-01-01T22:00:00-06:00",
           "title": "DJ Nicko",
           "dj": "DJ Nicko",
@@ -8692,12 +8625,38 @@
         },
         {
           "start": "2027-01-08T15:00:00-06:00",
-          "end": "2027-01-08T15:15:00-06:00",
+          "end": "2027-01-08T16:00:00-06:00",
           "title": "Main",
           "dj": null,
           "live_dj": false,
           "description": "No scheduled programme.",
           "fallback": true
+        },
+        {
+          "start": "2027-01-08T16:00:00-06:00",
+          "end": "2027-01-08T17:00:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T17:00:00-06:00",
+          "end": "2027-01-08T18:00:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T18:00:00-06:00",
+          "end": "2027-01-08T20:00:00-06:00",
+          "title": "DJ Nicko",
+          "dj": "DJ Nicko",
+          "live_dj": true,
+          "description": "Streamer: DJ Nicko"
         }
       ]
     },
@@ -8706,44 +8665,16 @@
       "name": "Mobile Studio Cam",
       "hls_url": "https://tv.913aycltfm.com/memfs/8ec7bda8-0ae8-4d41-83f9-68e140c17757.m3u8",
       "current": {
-        "start": "2027-01-01T15:15:00-06:00",
-        "end": "2027-01-01T16:00:00-06:00",
-        "title": "Main",
-        "dj": null,
-        "live_dj": false,
-        "description": "No scheduled programme.",
-        "fallback": true
+        "start": "2027-01-01T20:00:00-06:00",
+        "end": "2027-01-01T22:00:00-06:00",
+        "title": "DJ Nicko",
+        "dj": "DJ Nicko",
+        "live_dj": true,
+        "description": "Streamer: DJ Nicko"
       },
       "schedule": [
         {
-          "start": "2027-01-01T15:15:00-06:00",
-          "end": "2027-01-01T16:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T16:00:00-06:00",
-          "end": "2027-01-01T17:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T17:00:00-06:00",
-          "end": "2027-01-01T18:00:00-06:00",
-          "title": "Main",
-          "dj": null,
-          "live_dj": false,
-          "description": "No scheduled programme.",
-          "fallback": true
-        },
-        {
-          "start": "2027-01-01T18:00:00-06:00",
+          "start": "2027-01-01T20:00:00-06:00",
           "end": "2027-01-01T22:00:00-06:00",
           "title": "DJ Nicko",
           "dj": "DJ Nicko",
@@ -9966,12 +9897,38 @@
         },
         {
           "start": "2027-01-08T15:00:00-06:00",
-          "end": "2027-01-08T15:15:00-06:00",
+          "end": "2027-01-08T16:00:00-06:00",
           "title": "Main",
           "dj": null,
           "live_dj": false,
           "description": "No scheduled programme.",
           "fallback": true
+        },
+        {
+          "start": "2027-01-08T16:00:00-06:00",
+          "end": "2027-01-08T17:00:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T17:00:00-06:00",
+          "end": "2027-01-08T18:00:00-06:00",
+          "title": "Main",
+          "dj": null,
+          "live_dj": false,
+          "description": "No scheduled programme.",
+          "fallback": true
+        },
+        {
+          "start": "2027-01-08T18:00:00-06:00",
+          "end": "2027-01-08T20:00:00-06:00",
+          "title": "DJ Nicko",
+          "dj": "DJ Nicko",
+          "live_dj": true,
+          "description": "Streamer: DJ Nicko"
         }
       ]
     }
